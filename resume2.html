@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Service Landing Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fff;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #e40046;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #e40046;
+    }
+
+    .quote-btn {
+      background-color: #e40046;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    .quote-btn:hover {
+      background-color: #c3003d;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 5%;
+      background: linear-gradient(90deg, #fff5f8 0%, #fde8ee 100%);
+    }
+
+    .hero-text {
+      flex: 1 1 450px;
+      max-width: 550px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 span {
+      color: #e40046;
+    }
+
+    .hero-text p {
+      margin-bottom: 25px;
+      color: #555;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background-color: #e40046;
+      color: white;
+    }
+    .btn-primary:hover {
+      background-color: #c3003d;
+    }
+
+    .btn-secondary {
+      background-color: white;
+      border: 2px solid #e40046;
+      color: #e40046;
+    }
+    .btn-secondary:hover {
+      background-color: #e40046;
+      color: white;
+    }
+
+    .hero-image {
+      flex: 1 1 350px;
+      text-align: center;
+    }
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .rating-badge {
+      position: absolute;
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 10px 15px;
+      border-radius: 25px;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      top: 10%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .section {
+      text-align: center;
+      padding: 50px 5%;
+    }
+
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .feature-box {
+      text-align: left;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .feature-box img {
+      height: 50px;
+      margin-bottom: 15px;
+    }
+
+    .feature-box h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .feature-box p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text {
+        order: 2;
+      }
+      .hero-image {
+        order: 1;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">COMPANY <span style="font-weight:400; color:#555; margin-left:5px;">business tagline</span></div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="quote-btn">Get A Quote</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Your Resume <span>Deserves A Yes</span> Let's Make It Happen</h1>
+      <p>If your resume isn’t getting responses, it's time for an upgrade. Get an ATS-optimized resume crafted by HR experts to help you land more interviews.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-secondary">RESUME PACKAGES</a>
+        <a href="#" class="btn btn-primary">CONTACT US</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=80" alt="Hero Image">
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>You're Not Just Another Applicant And Your Resume Shouldn't Look Like One</h2>
+    <div class="features">
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135673.png" alt="">
+        <h3>A Resume That Passes ATS Filters</h3>
+        <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes — not rejection piles.</p>
+      </div>
+
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922561.png" alt="">
+        <h3>A Cover Letter That Gets Read</h3>
+        <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+      </div>
+
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="">
+        <h3>A LinkedIn Profile That Works For You</h3>
+        <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+      </div>
+
+      <div class="feature-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2645/2645897.png" alt="">
+        <h3>Interview Confidence</h3>
+        <p>Interview preparation with real HR professionals so you speak clearly, confidently, and convincingly.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
